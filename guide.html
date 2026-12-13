@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ZentBooks trial guide</title>
+<title>Duesquare trial guide</title>
 <style>
 :root { --bg: #f5f7f8; --sheet: #fff; --ink: #1c2230; --muted: #596273; --rule: #d8dee3; --teal: #2f7565; color-scheme: light dark; }
 @media (prefers-color-scheme: dark) { :root { --bg: #0f1416; --sheet: #161d20; --ink: #e8edef; --muted: #a0abb2; --rule: #2b353a; --teal: #5cb39f; } }
@@ -32,7 +32,7 @@ tfoot { font-weight: 600; }
 </head>
 <body>
 <main>
-<h1>ZentBooks trial guide</h1>
+<h1>Duesquare trial guide</h1>
 <p>This walks through bills, payments, assets and depreciation with made-up numbers, in about 30 minutes. At the end, your trial balance should match the one below. Keep your current system as the official books during the trial.</p>
 
 <h2>Install</h2>
@@ -42,15 +42,15 @@ tfoot { font-weight: 600; }
 <p>Date everything in <b>last month</b>, so the depreciation step lines up.</p>
 <ol>
   <li><b>Create the books.</b> Choose <b>New books file</b> and enter a test company name, any 9-digit TIN and a passphrase. Write the passphrase down: nobody can reset it, including us.</li>
-  <li><b>Put money in the bank.</b> Journal, <b>New entry</b>: debit 1020 Cash in bank 200,000, credit 3000 Owner's or share capital 200,000.</li>
-  <li><b>Enter a bill.</b> Bills and expenses, <b>New bill</b>. Use <b>Add a supplier</b> to make one. Leave <b>Amounts include VAT</b> ticked and enter two lines, both 12% VAT with no withholding: 1500 Property and equipment, "Laptops", 67,200; and 6130 Office supplies, 1,120.
+  <li><b>Put money in the bank.</b> Records, Journal, <b>New entry</b>: debit 1020 Cash in bank 200,000, credit 3000 Owner's or share capital 200,000.</li>
+  <li><b>Enter a bill.</b> Purchases, Bills and expenses, <b>New bill</b>. Use <b>Add a supplier</b> to make one. Leave <b>Amounts include VAT</b> ticked and enter two lines, both 12% VAT with no withholding: 1500 Property and equipment, "Laptops", 67,200; and 6130 Office supplies, 1,120.
     <span class="check">Check: owed to the supplier is 68,320.00, of which VAT is 7,320.00.</span></li>
-  <li><b>Pay it.</b> Check vouchers, <b>Pay bills</b>. Tick the bill, set Paid by to Bank transfer, and choose <b>Save and print</b>, which saves the voucher as a PDF.
+  <li><b>Pay it.</b> Purchases, Check vouchers, <b>Pay bills</b>. Tick the bill, set Paid by to Bank transfer, and choose <b>Save and print</b>, which saves the voucher as a PDF.
     <span class="check">Check: the voucher is CV-000001 and the bill now says Paid.</span></li>
-  <li><b>Record payroll.</b> Journal, <b>New entry</b>: debit 6000 Salaries and wages 20,000 and 6010 SSS, PhilHealth and Pag-IBIG contributions 2,000; credit 2300 SSS, PhilHealth and Pag-IBIG payable 3,000 and 2100 Accrued expenses 19,000.</li>
-  <li><b>Pay SSS.</b> Check vouchers, <b>Other payment</b>. Add SSS as the payee, choose account 2300, 3,000, by bank transfer.
+  <li><b>Record payroll.</b> Records, Journal, <b>New entry</b>: debit 6000 Salaries and wages 20,000 and 6010 SSS, PhilHealth and Pag-IBIG contributions 2,000; credit 2300 SSS, PhilHealth and Pag-IBIG payable 3,000 and 2100 Accrued expenses 19,000.</li>
+  <li><b>Pay SSS.</b> Purchases, Check vouchers, <b>Other payment</b>. Add SSS as the payee, choose account 2300, 3,000, by bank transfer.
     <span class="check">You would pay the 19,000 in wages the same way, from 2100. Leave it unpaid for this test.</span></li>
-  <li><b>List the asset.</b> Fixed assets shows the laptops waiting. Choose <b>Add Laptops</b>, with a useful life of 5 years.
+  <li><b>List the asset.</b> Records, Fixed assets shows the laptops waiting. Choose <b>Add Laptops</b>, with a useful life of 5 years.
     <span class="check">Check: the cost is 60,000.00, without the VAT, and depreciation is 1,000.00 a month.</span></li>
   <li><b>Post depreciation.</b> Choose <b>Post depreciation</b> for last month. Try posting the same month again: it should refuse.</li>
   <li><b>Compare.</b> Reports, Trial balance, as of today:</li>
@@ -80,7 +80,7 @@ tfoot { font-weight: 600; }
   <li><b>Mistakes:</b> nothing is edited or deleted. Void the bill or voucher and enter it again.</li>
   <li><b>Loan payments:</b> put the principal on Other payment (2400 Loans payable) and the interest on a separate expense.</li>
   <li><b>Assets you already own:</b> enter their cost and depreciation in the opening balances, then add each one under Fixed assets.</li>
-  <li><b>Backups:</b> set a folder under Backup and export before you enter real data.</li>
+  <li><b>Backups:</b> open Settings at the bottom of the side menu, then Backup and export, and set a folder before you enter real data.</li>
   <li><b>Not in this trial:</b> supplier debit memos, cash advances with liquidation, importing bills, recurring bills, selling or scrapping an asset, and approvals.</li>
 </ul>
 

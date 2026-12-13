@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Download ZentBooks for Windows</title>
+<title>Download Duesquare for Windows</title>
 <link rel="icon" href="data:,">
-<meta name="description" content="Bookkeeping for accounting firms, kept on your own computer. Download ZentBooks for Windows.">
+<meta name="description" content="Bookkeeping for accounting firms, kept on your own computer. Download Duesquare for Windows.">
 <style>
 /* A sheet of columnar ledger paper: green rules, a red margin line, and the accountant's red
    double rule under the total, which here is the download. Everything below the sheet stays plain. */
@@ -150,11 +150,11 @@ footer { padding-top: 1.5rem; border-top: 1px solid var(--rule); color: var(--in
 <body>
 <header class="sheet">
   <div class="sheet-inner">
-    <p class="brand">ZentBooks</p>
+    <p class="brand">Duesquare</p>
     <h1>Books for accounting firms, kept on your own computer.</h1>
     <p class="lead">Each client's books live in one encrypted file on your computer or shared folder, and nothing is uploaded. Tax forms for the Philippines (BIR) are built in.</p>
     <div class="download">
-      <a id="download" class="button" href="https://github.com/arnoldagura/zentbooks-releases/releases">Download for Windows</a>
+      <a id="download" class="button" href="https://github.com/arnoldagura/duesquare-releases/releases">Download for Windows</a>
       <p id="release" class="release" aria-live="polite">Finding the latest version…</p>
     </div>
   </div>
@@ -166,7 +166,7 @@ footer { padding-top: 1.5rem; border-top: 1px solid var(--rule); color: var(--in
     <ol>
       <li>Open the file you downloaded. Its name ends in <b>x64-setup.exe</b>.</li>
       <li>If Windows says <b>Windows protected your PC</b>, choose <b>More info</b>, then <b>Run anyway</b>. This version isn't signed yet, so Windows doesn't recognise the publisher.</li>
-      <li>Follow the installer, then open ZentBooks and choose <b>New books file</b>.</li>
+      <li>Follow the installer, then open Duesquare and choose <b>New books file</b>.</li>
     </ol>
   </section>
 
@@ -177,7 +177,7 @@ footer { padding-top: 1.5rem; border-top: 1px solid var(--rule); color: var(--in
 
   <section aria-labelledby="updates">
     <h2 id="updates">Updates</h2>
-    <p>ZentBooks looks for a new version each time it starts, and you can choose <b>Check for updates</b> on its home screen. Updating restarts the app and leaves your books files as they are.</p>
+    <p>Duesquare looks for a new version each time it starts, and you can choose <b>Check for updates</b> on its home screen. Updating restarts the app and leaves your books files as they are.</p>
   </section>
 
   <section aria-labelledby="trial">
@@ -193,7 +193,7 @@ footer { padding-top: 1.5rem; border-top: 1px solid var(--rule); color: var(--in
 // Points the button at the newest published release's Windows installer. Drafts and pre-releases
 // are skipped by GitHub's "latest". If the lookup fails, the button opens the list of releases.
 (function () {
-  var REPO = "arnoldagura/zentbooks-releases";
+  var REPO = "arnoldagura/duesquare-releases";
   var button = document.getElementById("download");
   var release = document.getElementById("release");
 

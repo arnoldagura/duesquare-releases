@@ -1,6 +1,6 @@
-# zentbooks-releases
+# duesquare-releases
 
-ZentBooks desktop app downloads and update feed.
+Duesquare desktop app downloads and update feed.
 
 - `index.html`: the download page, served by GitHub Pages. Its button finds the newest published release's `x64-setup.exe` by itself.
 - `guide.html`: the client trial guide, copied from `docs/client-trial-guide.html` in the app's repo. Copy it again when that changes.
